@@ -138,25 +138,11 @@ Here is a unified grid of technologies I work with daily:
 <!--START_SECTION:waka-->
 
 ```txt
-Dart         20 hrs 22 mins        █████████████░░░░░░░░░░░░   51.41 %
-Markdown     10 hrs 41 mins        ██████▓░░░░░░░░░░░░░░░░░░   26.97 %
-YAML         4 hrs 39 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 %
-Swift        2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.52 %
-JSON         50 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
-
-AI Code      11,792 lines          ████████████████████████▒   97.75 %
-Human Code   271 lines             ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.25 %
-
-AI Stats
-  Prompts      354
-  Sessions     26
-  Tokens       73,669,990 in / 13,792,223 out
-  Est. Cost    $172.72
-
-AI Models
-  GPT                11,012 lines
-  Sonnet             474 lines
-  Github-Copilot-Cli 306 lines
+Dart         22 hrs 7 mins         ████████████░░░░░░░░░░░░░   48.02 %
+Markdown     13 hrs 30 mins        ███████▒░░░░░░░░░░░░░░░░░   29.31 %
+YAML         4 hrs 48 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.46 %
+Swift        2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
+JSON         1 hr 17 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.81 %
 ```
 
 <!--END_SECTION:waka-->
