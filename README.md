@@ -138,11 +138,11 @@ Here is a unified grid of technologies I work with daily:
 <!--START_SECTION:waka-->
 
 ```txt
-Dart         22 hrs 7 mins         ████████████░░░░░░░░░░░░░   48.02 %
-Markdown     13 hrs 30 mins        ███████▒░░░░░░░░░░░░░░░░░   29.31 %
-YAML         4 hrs 48 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.46 %
-Swift        2 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
-JSON         1 hr 17 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.81 %
+Dart         9 hrs 26 mins         ███████████░░░░░░░░░░░░░░   43.39 %
+Markdown     4 hrs 37 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.23 %
+Other        3 hrs 36 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.61 %
+YAML         1 hr 13 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.64 %
+JSON         1 hr 7 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.14 %
 ```
 
 <!--END_SECTION:waka-->
